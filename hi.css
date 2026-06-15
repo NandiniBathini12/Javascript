@@ -1,0 +1,34 @@
+#table2 {
+    border: 2px solid black;
+    border-spacing: 20px;
+}
+
+#table2 th,
+#table2 td {
+    border: 2px solid black;
+    padding: 20px;
+}
+
+#table3 {
+    border-collapse: collapse;
+    border: 2px solid black;
+}
+
+#table3 th,
+#table3 td {
+    border: 2px solid black;
+    padding: 10px;
+}
+
+/* #table3 th:nth-child(even), #table3 td:nth-child(even) {
+    background-color: aqua;
+}
+
+#table3 tr:nth-child(odd) {
+    background-color: bisque;
+} */
+
+#table3 tr:hover {background-color: #D6EEEE;}
+/* by using above will add border around the table cellls */
+
+/* border-collapse and border-spacing won't work together */
